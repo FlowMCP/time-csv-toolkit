@@ -8,7 +8,7 @@ columns never overwritten), and run a **deterministic, structured** method famil
 
 It is the time-axis sibling of the geo add-ons (`geo-csv-tsv-toolkit` et al.).
 
-## Two leitsätze
+## Two principles
 
 1. **LLMs cannot do date arithmetic reliably** (`"+24h to Jan 30"` is ambiguous: 24h ≠ 1 day;
    leap years; month boundaries). → the API is **deterministic and structured** (amount + unit
