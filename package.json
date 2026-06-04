@@ -1,0 +1,28 @@
+{
+    "name": "time-csv-toolkit",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "FlowMCP time add-on (In-Memory): load event CSV files from a URL with mandatory parse config, validate-on-load, and a deterministic, structured method family (addInterval, eventsInRange, eventsInCalendarWeek, timeResolve). Dates are normalized to ISO 8601 additively (original columns never overwritten); a date without time is a 24h period, a date with time is an instant. No external date library — native-first.",
+    "main": "src/index.mjs",
+    "license": "MIT",
+    "author": "FlowMCP",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/FlowMCP/time-csv-toolkit.git"
+    },
+    "bugs": {
+        "url": "https://github.com/FlowMCP/time-csv-toolkit/issues"
+    },
+    "homepage": "https://github.com/FlowMCP/time-csv-toolkit#readme",
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "scripts": {
+        "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --passWithNoTests",
+        "test:coverage:src": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage --passWithNoTests"
+    },
+    "devDependencies": {
+        "@types/node": "^22.10.0",
+        "jest": "^30.0.0"
+    }
+}
