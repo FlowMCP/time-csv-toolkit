@@ -23,7 +23,7 @@
     },
     "devDependencies": {
         "@types/node": "^22.10.0",
-        "jest": "^30.0.0"
+        "jest": "^30.5.2"
     },
     "overrides": {
         "glob": "^14.0.7",
